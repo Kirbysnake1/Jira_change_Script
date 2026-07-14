@@ -1,0 +1,29 @@
+{
+    "expand": "transitions",
+    "transitions": [
+        {
+            "id": "20",
+            "name": "Finalizado",
+            "to": {
+                "self": "https://virtualsoftlatam.atlassian.net/rest/api/3/status/12839",
+                "description": "",
+                "iconUrl": "https://virtualsoftlatam.atlassian.net/",
+                "name": "finalizado",
+                "id": "12839",
+                "statusCategory": {
+                    "self": "https://virtualsoftlatam.atlassian.net/rest/api/3/statuscategory/3",
+                    "id": 3,
+                    "key": "done",
+                    "colorName": "green",
+                    "name": "Done"
+                }
+            },
+            "hasScreen": false,
+            "isGlobal": false,
+            "isInitial": false,
+            "isAvailable": true,
+            "isConditional": false,
+            "isLooped": false
+        }
+    ]
+}
